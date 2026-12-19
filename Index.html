@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b18">
+  <title>ULTRA 3D | Gaming World</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a class="logo" href="#home">ULTRA<span>3D</span></a>
+
+  <button class="menu-btn" id="menuBtn">☰</button>
+
+  <nav id="navigation">
+    <a href="#home">Home</a>
+    <a href="#games">Games</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="tag">NEXT GENERATION GAMING</span>
+      <h1>ENTER THE <span>3D WORLD</span></h1>
+      <p>Experience a new dimension of browser gaming.</p>
+      <a href="#play" class="main-btn">PLAY NOW ↗</a>
+    </div>
+  </section>
+
+  <section class="game-section" id="play">
+    <div class="section-heading">
+      <span class="tag">INTERACTIVE EXPERIENCE</span>
+      <h2>3D SPACE GAME</h2>
+      <p>Collect energy orbs and increase your score.</p>
+    </div>
+
+    <div class="game-panel">
+      <div class="game-top">
+        <span>SPACE EXPLORER</span>
+        <span id="status">READY</span>
+      </div>
+
+      <div id="game-container">
+        <div class="loading" id="loading">Loading 3D World...</div>
+      </div>
+
+      <div class="game-info">
+        <div>SCORE <strong id="score">0</strong></div>
+        <div>LEVEL <strong id="level">1</strong></div>
+        <div>BEST <strong id="best">0</strong></div>
+      </div>
+
+      <div class="game-buttons">
+        <button id="startBtn">START GAME</button>
+        <button id="pauseBtn">PAUSE</button>
+        <button id="resetBtn">RESTART</button>
+        <button id="soundBtn">SOUND: ON</button>
+      </div>
+
+      <div class="touch-controls">
+        <button data-move="up">▲</button>
+        <div>
+          <button data-move="left">◀</button>
+          <button data-move="down">▼</button>
+          <button data-move="right">▶</button>
+        </div>
+      </div>
+
+      <p class="instructions">
+        Desktop: Arrow keys / WASD |
+        Mobile: Use touch controls
+      </p>
+    </div>
+  </section>
+
+  <section class="game-section" id="games">
+    <div class="section-heading">
+      <span class="tag">GAME COLLECTION</span>
+      <h2>EXPLORE GAMES</h2>
+    </div>
+
+    <div class="game-grid">
+      <article class="game-card">
+        <div class="game-icon">🚀</div>
+        <h3>Space Explorer</h3>
+        <p>Explore the 3D universe.</p>
+        <a href="#play">PLAY GAME ↗</a>
+      </article>
+
+      <article class="game-card">
+        <div class="game-icon">🏎️</div>
+        <h3>Racing World</h3>
+        <p>Coming soon.</p>
+        <span class="coming">COMING SOON</span>
+      </article>
+
+      <article class="game-card">
+        <div class="game-icon">🐍</div>
+        <h3>Snake World</h3>
+        <p>Classic gaming experience.</p>
+        <span class="coming">COMING SOON</span>
+      </article>
+    </div>
+  </section>
+
+  <section class="about-section" id="about">
+    <span class="tag">ABOUT PLATFORM</span>
+    <h2>WELCOME TO ULTRA 3D</h2>
+    <p>
+      A browser-based gaming platform built with HTML,
+      CSS, JavaScript and Three.js.
+      Designed for mobile and desktop players.
+    </p>
+  </section>
+
+  <section class="about-section" id="contact">
+    <span class="tag">CONTACT</span>
+    <h2>LET'S CONNECT</h2>
+    <p>Thanks for visiting Ultra 3D Gaming World.</p>
+    <a class="main-btn" href="#home">BACK TO TOP ↑</a>
+  </section>
+</main>
+
+<footer>
+  © 2026 ULTRA 3D GAMING. ALL RIGHTS RESERVED.
+</footer>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
