@@ -360,3 +360,6 @@ window.addEventListener("resize", resizeGame);
 resizeGame();
 
 loading.style.display = "none";
+document.getElementById("menuBtn").onclick = () => {
+  document.getElementById("navigation").classList.toggle("open");
+};
